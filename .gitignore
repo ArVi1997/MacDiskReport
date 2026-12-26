@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+*.swp
+
+# Swift / Xcode
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# Bundle compilé et archives de release
+MacDiskReport.app/
+*.zip
+*.dmg
